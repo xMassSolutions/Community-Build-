@@ -1,0 +1,13 @@
+# dev artifacts
+server.log
+dbg_*.png
+crop.png
+full.jpg
+face_crop.jpg
+side_crop.jpg
+frames/
+render/
+
+# os
+.DS_Store
+Thumbs.db
