@@ -1,8 +1,12 @@
-# MODEL REFINEMENT BRIEF — queued 2026-12-18
+# PROJECT QUALITY STANDARD — 3D assets
+
+Established 2026-12-18. This is the standing bar for **every 3D asset in this
+project going forward** — characters, props and sets — not a one-off brief.
+Each asset keeps its own design, identity and silhouette; the finish pass is
+what changes.
 
 > "Improve the existing 3D model while preserving its original design, identity,
-> proportions, and overall structure." — user brief, to implement next session.
-> **Not started.**
+> proportions, and overall structure." — original brief, queued 2026-12-18.
 
 ## Objective
 Turn the existing procedural character into a significantly more detailed,

@@ -1,5 +1,10 @@
 # HANDOFF — paused 2026-12-18
 
+## Standing quality standard
+`MODEL_REFINEMENT_BRIEF.md` is the bar for every 3D asset going forward
+(characters, props, sets): preserve design and silhouette, continuous clean
+geometry, bevels, PBR, higher-resolution textures, optimized mesh.
+
 ## What exists
 
 ### 1. ISLAND WALK (main, pushed)

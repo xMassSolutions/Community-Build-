@@ -38,6 +38,14 @@ Three.js r169 loads from jsDelivr, so the page needs a network connection.
 - **Look** — ACES tone mapping, bloom, fog, 2.39:1 letterbox, procedural grain
   and vignette, title card and timecode.
 
+## Quality standard
+
+Every 3D asset going forward — characters, props, sets — gets the finish pass in
+[`MODEL_REFINEMENT_BRIEF.md`](MODEL_REFINEMENT_BRIEF.md): preserve the design and
+silhouette, continuous clean geometry, 2–4 mm bevels, PBR materials,
+higher-resolution textures, and an optimized mesh. This is the project bar, not
+a one-off.
+
 ## Status
 
 Work in progress. Character likeness and colour grade are still being
