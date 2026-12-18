@@ -50,13 +50,21 @@ Never use 8787 (user's gateway).
   window.
 - No MP4, no poster, nothing committed for CELL yet.
 
+## Queued for next session
+**Model refinement brief — see `MODEL_REFINEMENT_BRIEF.md`.** User-supplied
+spec, queued 2026-12-18, **not started**. Implement before the final render:
+geometry cleanup, bevels, PBR materials, textures, subtle details, optimization
+— preserving identity, proportions and silhouette.
+
 ## Next session order
-1. Inspect the last cell frames (`cell_10_8.jpg`, `cell_6_2.jpg`).
-2. Fix the seated/photo pose; verify from front, 3/4, profile.
-3. Review `enhance/pass-1`; merge the character improvements into
+0. Read `MODEL_REFINEMENT_BRIEF.md`; choose Blender hybrid vs pure Three.js.
+1. Review `enhance/pass-1`; merge the character improvements into
    `character.js` (do not re-copy the old face).
-4. Grade pass, then render 480 frames at 24 fps and encode H.264.
-5. Commit + push; update README.
+2. Inspect the last cell frames (`cell_10_8.jpg`, `cell_6_2.jpg`).
+3. Fix the seated/photo pose; verify from front, 3/4, profile.
+4. Implement the model refinement; re-verify both scenes.
+5. Grade pass, then render 480 frames at 24 fps and encode H.264.
+6. Commit + push; update README.
 
 ## Debug hooks (cell.js)
 `__scrub(t)`, `__frame(t)` (1280×720 JPEG data URL), `__cam(x,y,z,lx,ly,lz,fov,t)`,
