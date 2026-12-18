@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>CELL 082 — 20s</title>
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { height:100%; background:#000; overflow:hidden; }
+  body { font-family:"Helvetica Neue", Helvetica, Arial, sans-serif; color:#f2e7d6; }
+
+  #frame {
+    position:fixed; inset:0; margin:auto;
+    width:min(100vw, 177.7778vh);
+    height:min(56.25vw, 100vh);
+    background:#000; overflow:hidden;
+  }
+  #frame canvas { position:absolute; inset:0; width:100%; height:100%; display:block; }
+  #hud { pointer-events:none; }
+
+  #hint {
+    position:absolute; right:26px; bottom:16px;
+    font-size:8px; letter-spacing:.26em; text-transform:uppercase;
+    color:rgba(242,231,214,.3); opacity:0; transition:opacity .35s ease; pointer-events:none;
+  }
+  @media (hover:hover) { body:hover #hint { opacity:1; } }
+
+  #load {
+    position:fixed; inset:0; z-index:20; background:#040506;
+    display:flex; align-items:center; justify-content:center; flex-direction:column;
+    transition:opacity .9s ease;
+  }
+  #load.gone { opacity:0; pointer-events:none; }
+  #load .a { font-size:10px; letter-spacing:.6em; opacity:.8; text-transform:uppercase; }
+  #load .b { margin-top:16px; font-size:8px; letter-spacing:.34em; opacity:.32; text-transform:uppercase; }
+
+  #err {
+    position:fixed; inset:0; z-index:30; background:#0a0a0c; color:#ffb0a0;
+    display:none; padding:40px; font:12px/1.6 ui-monospace, Menlo, monospace;
+    white-space:pre-wrap; overflow:auto;
+  }
+  #err.on { display:block; }
+</style>
+</head>
+<body>
+
+<div id="frame">
+  <canvas id="stage" width="1280" height="720"></canvas>
+  <canvas id="hud" width="1280" height="720"></canvas>
+  <div id="hint">click pause · r restart · f fullscreen</div>
+</div>
+
+<div id="load"><div class="a">Cell 082</div><div class="b">Opening the cell…</div></div>
+<pre id="err"></pre>
+
+<script>
+  window.__errors = [];
+  function showErr(msg) {
+    window.__errors.push(msg);
+    const el = document.getElementById('err');
+    el.classList.add('on');
+    el.textContent = 'RENDER ERROR\n\n' + window.__errors.join('\n');
+  }
+  window.addEventListener('error', (e) => showErr(String(e.message || e)));
+  window.addEventListener('unhandledrejection', (e) => showErr('promise: ' + (e.reason && e.reason.message ? e.reason.message : String(e.reason))));
+</script>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.169.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.169.0/examples/jsm/"
+  }
+}
+</script>
+<script type="module" src="./cell.js"></script>
+
+</body>
+</html>

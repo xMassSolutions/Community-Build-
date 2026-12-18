@@ -5,6 +5,8 @@ crop.png
 full.jpg
 face_crop.jpg
 side_crop.jpg
+cell_*.jpg
+iso_*.jpg
 frames/
 render/
 
